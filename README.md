@@ -1,3 +1,13 @@
+# Corrije Aí — Educational Technology
+
+Collaborative Inteli project for Instituto Ponte, focused on an educational web application and its supporting backend and documentation.
+
+**Engineering focus:** full-stack web development, structured data, user workflows and team-based software delivery. See the original project description and documentation for features, testing and contributors.
+
+The academic context, institutional requirements and full team credits are retained below. This overview does not attribute collective work to a single contributor.
+
+---
+
 # Inteli - Instituto de Tecnologia e Liderança
 
 <p align="center">
