@@ -6,6 +6,24 @@ Collaborative Inteli project for Instituto Ponte, focused on an educational web 
 
 The academic context, institutional requirements and full team credits are retained below. This overview does not attribute collective work to a single contributor.
 
+## Product and delivery evidence
+
+The application brings assessment creation, submission, correction and reporting into one workflow for students, teachers and coordinators. It uses Fastify/TypeScript, PostgreSQL and React/Vite.
+
+| Final delivery evidence recorded in the original README | Result |
+| --- | ---: |
+| Backend test suites / tests | 54 / 438 |
+| Frontend test files / tests | 31 / 123 |
+| Backend statement coverage | 88.90% |
+| Frontend statement coverage | 90.84% |
+
+These are reported historical test results, not a new execution or proof of current adoption.
+
+[Original 3-minute product demonstration](https://www.youtube.com/watch?v=qNYkW6TVNxA) · [Interface prototypes](assets/Prototipo_imagens/) · [Frontend instructions](src/view/README.md) · [Technical case study](https://pablo-marchina.github.io/case-studies.html#corrije).
+
+The team credits and local evaluator instructions remain below.
+
+
 ---
 
 # Inteli - Instituto de Tecnologia e Liderança
